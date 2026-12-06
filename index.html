@@ -12,6 +12,22 @@
       <p id="message">Bienvenue dans notre application.</p>
       <button onclick="afficherMessage()">Afficher un message</button>
       <p>Nombre d'apprenants : <span id="total">3</span></p>
+
+      <section>
+        <label for="recherche">Rechercher un apprenant :</label>
+        <input
+          id="recherche"
+          type="search"
+          placeholder="Nom de l'apprenant"
+          oninput="rechercherApprenant()"
+        />
+        <ul id="apprenants">
+          <li>Sara</li>
+          <li>Youssef</li>
+          <li>Amine</li>
+        </ul>
+        <p id="resultat-recherche" aria-live="polite"></p>
+      </section>
     </main>
     <script src="app.js"></script>
   </body>
